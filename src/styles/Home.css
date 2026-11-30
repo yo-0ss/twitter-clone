@@ -1,7 +1,7 @@
 .home-main {
   display: flex;
   flex-direction: column;
-  padding: 20px;
+  padding: 0;
   width: 100%;
   text-align: center;
 }
@@ -60,7 +60,7 @@
   list-style: none;
   padding: 0;
   margin: 0;
-  max-width: 600px;
+  max-width: 70%;
   margin: 0 auto;
   text-align: left;
 }
